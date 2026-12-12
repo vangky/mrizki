@@ -1,0 +1,8 @@
+{
+  "name": "Remix RunwayLab",
+  "description": "Interactive startup runway and SaaS unit-economics calculator with live burn rate, zero-cash date, hiring plan, and break-even projections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">RunwayLab</string>
+    <string name="tab_cockpit">Cockpit</string>
+    <string name="tab_model">Model</string>
+    <string name="tab_metrics">Metrics</string>
+    <string name="hero_runway_title">Cash Runway</string>
+    <string name="hero_zero_cash_title">Zero-Cash Date</string>
+    <string name="hero_breakeven_title">Break-Even</string>
+    <string name="hero_net_burn_title">Current Burn</string>
+    <string name="chart_cash_title">Cash Balance &amp; Zero-Cash Trajectory</string>
+    <string name="chart_burn_title">Monthly Burn vs. Gross Profit</string>
+    <string name="chart_flow_title">Monthly Cash-Flow Breakdown</string>
+    <string name="action_add_hire">Add Hire</string>
+    <string name="action_pin_baseline">Pin Baseline</string>
+    <string name="action_clear_baseline">Clear Baseline</string>
+    <string name="empty_hires_title">No planned hires modeled yet</string>
+    <string name="empty_hires_subtitle">Add upcoming engineering, sales, or product hires to see their exact impact on burn rate and zero-cash date.</string>
+</resources>
